@@ -1,0 +1,126 @@
+{
+  "module": {
+    "category": "Datenaustausch",
+    "context": "heidelberg",
+    "id": "14049",
+    "name": "heidelberg",
+    "version": "0.6.2",
+    "inputs": [
+      {
+        "label": "Modbus Servername",
+        "identifier": "modbus_hostname",
+        "init_value": "",
+        "type": "string"
+      },
+      {
+        "label": "Modbus TCP Port",
+        "identifier": "port",
+        "init_value": 502,
+        "type": "number"
+      },
+      {
+        "label": "Modbus Device Id",
+        "identifier": "device_id",
+        "init_value": 1,
+        "type": "number"
+      },
+      {
+        "label": "Trigger",
+        "identifier": "trigger",
+        "init_value": 0,
+        "type": "number"
+      },
+      {
+        "label": "Poll interval [s]",
+        "identifier": "interval",
+        "init_value": 20,
+        "type": "number"
+      },
+      {
+        "label": "Lock",
+        "identifier": "lock",
+        "init_value": 0,
+        "type": "number"
+      },
+      {
+        "label": "Standby allowed",
+        "identifier": "standby_allowed",
+        "init_value": 1,
+        "type": "number"
+      },
+      {
+        "label": "Max current [A]",
+        "identifier": "max_current_a",
+        "init_value": 16,
+        "type": "number"
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Verbunden",
+        "identifier": "connected",
+        "init_value": "0",
+        "type": "number"
+      },
+      {
+        "label": "Temperatur PCB [C]",
+        "identifier": "pcb_temp",
+        "init_value": "0",
+        "type": "number"
+      },
+      {
+        "label": "Power [W]",
+        "identifier": "power_va",
+        "init_value": "0",
+        "type": "number"
+      },
+      {
+        "label": "Charging State",
+        "identifier": "charging_state",
+        "init_value": "0",
+        "type": "number"
+      },
+      {
+        "label": "Charging State String",
+        "identifier": "charging_state_string",
+        "init_value": "",
+        "type": "string"
+      },
+      {
+        "label": "SW Locked",
+        "identifier": "sw_locked",
+        "init_value": "0",
+        "type": "number"
+      },
+      {
+        "label": "HW Locked",
+        "identifier": "hw_locked",
+        "init_value": "0",
+        "type": "number"
+      },
+      {
+        "label": "Max current [A]",
+        "identifier": "max_current_a",
+        "init_value": "0",
+        "type": "number"
+      },
+      {
+        "label": "Energy [Wh]",
+        "identifier": "energy_vah",
+        "init_value": "0",
+        "type": "number"
+      }
+    ],
+    "stores": [],
+    "timers": [
+	{
+	    "identifier": "poller"
+	}
+    ],
+    "scripts": [
+      {
+        "filename": "hsl3_14049_heidelberg.py"
+      }
+    ]
+  }
+}
