@@ -10,7 +10,7 @@ class ModuleTest(unittest.TestCase):
     def setUp(self):
         self.fw = Hsl3Framework("config.json")
 
-        self.input = {"modbus_hostname": b"modbus2.lan",
+        self.input = {"modbus_hostname": b"heidelberg.lan",
               "port": 502,
               "device_id": 2,
               "trigger": 0,
